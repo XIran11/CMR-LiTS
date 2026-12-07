@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the CMR-LiTS manuscript and the original datasets when using this implementation."
+title: "CMR-LiTS: A Causality-Inspired Framework for Multi-Scale Refined Liver Tumor Segmentation"
+type: software
+version: 0.1.0
+authors:
+  - name: "CMR-LiTS contributors"
+abstract: "Unified liver CT tumor segmentation with text-guided counterfactual learning, Lorentz hierarchical semantics and evidence-guided candidate decisions."
+keywords:
+  - liver tumor segmentation
+  - counterfactual learning
+  - Lorentz geometry
+  - medical image segmentation
